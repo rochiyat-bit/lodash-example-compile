@@ -2,12 +2,38 @@
   "name": "lodash-playground",
   "version": "1.0.0",
   "description": "Interactive Lodash Playground with live code execution",
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": [
+    "lodash",
+    "playground",
+    "interactive",
+    "code-editor",
+    "javascript",
+    "utility-library",
+    "nextjs",
+    "react",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rochiyat-bit/lodash-example-compile.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rochiyat-bit/lodash-example-compile/issues"
+  },
+  "homepage": "https://github.com/rochiyat-bit/lodash-example-compile#readme",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "build:analyze": "ANALYZE=true next build",
+    "export": "next build && next export",
+    "clean": "rm -rf .next out node_modules",
+    "reinstall": "npm run clean && npm install"
   },
   "dependencies": {
     "lodash": "^4.17.21",

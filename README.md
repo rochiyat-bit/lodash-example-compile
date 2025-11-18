@@ -1,6 +1,13 @@
 # Lodash Playground
 
+![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue?style=flat-square&logo=typescript)
+![Lodash](https://img.shields.io/badge/Lodash-4.17.21-3492ff?style=flat-square&logo=lodash)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
 Interactive web application untuk belajar dan eksplorasi semua fungsi Lodash dengan live code execution.
+
+[Live Demo](#) | [Documentation](./DEPLOYMENT.md) | [Contributing](./CONTRIBUTING.md)
 
 ## Fitur
 
